@@ -1,3 +1,4 @@
 # Skills
 
-Reusable capability packages that encode product judgment, not just formatting.
+Structured AI capabilities that encode product knowledge and working methods.
+
