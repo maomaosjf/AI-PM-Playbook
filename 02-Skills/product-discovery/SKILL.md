@@ -1,3 +1,11 @@
+---
+
+name: product-discovery
+
+description: 帮助产品经理将模糊、不完整或方案早熟的B端需求，转化为经过验证的结构化需求。Use when 业务方给出的需求包含未经验证的目标-方案逻辑链、模糊未定义的业务概念、或直接跳到解决方案而未说明问题本身。
+
+---
+
 # B2B Product Discovery Skill
 
 ## Purpose
